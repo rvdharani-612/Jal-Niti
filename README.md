@@ -1,4 +1,4 @@
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/1ced4425-7024-4dba-ba16-7e1561375847" /># Jal-Niti: Agentic Water-Allocation Cabinet for Drought Districts
+# Jal-Niti: Agentic Water-Allocation Cabinet for Drought Districts
 
 > **Smarter Water Decisions for a Drought-Resilient Bharat**  
 > A deterministic water-balance simulator paired with a 5-agent policy debate cabinet and human-in-the-loop sign-off terminal.
@@ -7,7 +7,7 @@ Deployed link: https://jal-niti.onrender.com
 
 ## 📸 Architecture Diagram
 
-![Uploading Gemini_Generated_Image_05fccf0b0a9546ec.png…]()
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/1ced4425-7024-4dba-ba16-7e1561375847" />
 
 
 <br>
