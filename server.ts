@@ -9,7 +9,7 @@ import { GoogleGenAI } from '@google/genai';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORT = Number(process.env.PORT) || 3000;
+const PORT = Number(process.env.PORT) || (process.env.NODE_ENV === 'production' ? 10000 : 3000);
 
 const ai = process.env.GEMINI_API_KEY
   ? new GoogleGenAI({
@@ -139,7 +139,7 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Jal-Niti server listening on http://localhost:${PORT}`);
+    console.log(`Jal-Niti server listening on http://0.0.0.0:${PORT}`);
   });
 }
 
