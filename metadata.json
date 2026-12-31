@@ -1,0 +1,6 @@
+{
+  "name": "Jal-Niti",
+  "description": "An agentic water-allocation cabinet for drought districts combining deterministic water-balance modeling, multi-agent policy debate, black-swan stress testing, and traceable officer sign-off.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
